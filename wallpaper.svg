@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0966bb"/><stop offset=".5" stop-color="#4caaed"/><stop offset="1" stop-color="#c0e4f2"/></linearGradient>
+<linearGradient id="hill" x1=".35" y1="0" x2=".7" y2="1"><stop stop-color="#8dc542"/><stop offset=".25" stop-color="#69ac28"/><stop offset=".62" stop-color="#397c1c"/><stop offset="1" stop-color="#1d551b"/></linearGradient>
+<linearGradient id="back" x2="0" y2="1"><stop stop-color="#609c30"/><stop offset="1" stop-color="#2b6526"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#d3e853" stop-opacity=".55"/><stop offset="1" stop-color="#a2d65c" stop-opacity="0"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+<filter id="grain"><feTurbulence baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".08"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+<filter id="grass"><feTurbulence baseFrequency=".018 .26" numOctaves="3" seed="8"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h1920v1200H0z"/>
+<g fill="#fff" opacity=".8" filter="url(#blur)">
+<path d="M-70 215c35-50 112-38 138-40 20-70 101-62 127-19 62-42 110 0 115 25 71-27 124 1 144 27 29-1 73 10 81 26-170 28-398 15-605-19z"/>
+<path d="M1081 155c16-29 58-25 80-23 28-48 80-24 95-7 42-28 99-8 111 20 45-9 76 8 84 21-119 16-261 12-370-11z" opacity=".9"/>
+<path d="M1358 369c20-31 74-31 104-25 15-58 83-59 112-20 43-53 127-40 157 0 81-32 151-1 176 24 75-2 89 17 112 39-214 20-442 10-661-18z"/>
+<path d="M530 310c19-25 51-28 76-19 27-28 53-29 76-7 41-5 64 6 70 19-56 10-154 11-222 7z" opacity=".5"/>
+</g>
+<path fill="url(#back)" d="M0 757c360-52 510 81 821 40 477-62 584-172 1099-89v492H0z"/>
+<path fill="url(#hill)" filter="url(#grass)" d="M0 730C271 586 481 556 728 639c328 110 540 270 1192 206v355H0z"/>
+<ellipse cx="470" cy="700" rx="800" ry="360" fill="url(#light)"/>
+<path d="M0 0h1920v1200H0z" fill="transparent" filter="url(#grain)"/>
+</svg>
